@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday Deal Finder 2026</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday deals, checked Nov 28, 2026. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="g-tv" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="g-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 19h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="g-audio" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="2" y="13" width="4" height="7" rx="2"/><rect x="18" y="13" width="4" height="7" rx="2"/></symbol>
+    <symbol id="g-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="g-game" viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 0 1 5 5v2a3 3 0 0 1-5.4 1.8L15 15H9l-1.6 1.8A3 3 0 0 1 2 15v-2a5 5 0 0 1 5-5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 11v3M5.5 12.5h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="11.5" r="1" fill="currentColor"/><circle cx="18" cy="13.5" r="1" fill="currentColor"/></symbol>
+    <symbol id="g-kitchen" viewBox="0 0 24 24"><path d="M4 10h16v3a8 8 0 0 1-16 0v-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 10V6a2 2 0 0 1 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="eyebrow">Black Friday &amp; Cyber Monday &middot; Nov 27&ndash;30, 2026</p>
+    <h1>DealHound</h1>
+    <p class="tagline">Real deals, checked today. Every price was read at its store or in a deals
+      roundup that names the store — no inflated &ldquo;was&rdquo; prices, no guesses.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find deals">
+    <input id="search" type="search" placeholder="Search deals — try &ldquo;OLED&rdquo;, &ldquo;AirPods&rdquo;, &ldquo;vacuum&rdquo;&hellip;" aria-label="Search deals">
+    <div class="chips" id="category-chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="discount-filter" aria-label="Filter by minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort" aria-label="Sort deals">
+          <option value="pct">Biggest % off</option>
+          <option value="save">Biggest $ saved</option>
+          <option value="low">New lows first</option>
+          <option value="price">Lowest price</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="lows-only"> New lows only</label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section id="deal-grid" class="grid" aria-label="Deals"></section>
+
+  <section id="deal-detail" class="detail" hidden></section>
+
+  <p class="empty" id="empty" hidden>No deals match those filters. Try clearing the search or lowering the discount.</p>
+</main>
+
+<footer class="wrap foot">
+  <h2>How these deals were checked</h2>
+  <p>Every price on this page was read on <strong>Nov 28, 2026 (09:35 UTC)</strong> at the
+    store named on the deal or in a deals roundup that names that store; each deal lists its
+    source. The &ldquo;usual&rdquo; price is the store&rsquo;s list price or the price the source
+    quoted as usual. <strong>Verdict</strong> is our honest read: <span class="v-new">New low</span> means
+    the lowest price the source has tracked, <span class="v-strong">Strong deal</span> means a deep
+    cut worth acting on, <span class="v-routine">Routine sale</span> means a real discount that is
+    modest or recurs often. Prices move fast on Black Friday weekend — check the store before
+    you buy. Store links go to the store&rsquo;s own search for the product. DealHound is not
+    affiliated with any store named here.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
